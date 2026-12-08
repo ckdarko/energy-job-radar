@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T02:45:46.982625+00:00",
-    "total_jobs": 207,
+    "last_updated": "2026-12-08T23:53:52.898649+00:00",
+    "total_jobs": 208,
     "sources_enabled": [
       "Adzuna",
       "Company Watchlist",
@@ -18,11 +18,11 @@
       "USAJOBS"
     ],
     "source_counts_raw": {
-      "Adzuna": 80,
-      "USAJOBS": 90,
-      "Greenhouse": 231,
-      "Lever": 53,
-      "Remotive": 140,
+      "Adzuna": 78,
+      "USAJOBS": 82,
+      "Greenhouse": 236,
+      "Lever": 52,
+      "Remotive": 150,
       "Arbeitnow": 600
     },
     "source_errors": [],
@@ -329,6 +329,33 @@
         "geothermal",
         "reservoir",
         "CV-matched title"
+      ]
+    },
+    {
+      "id": "7e62c27de0da1ca8",
+      "title": "Process Engineer",
+      "company": "Fervo Energy",
+      "location": "Houston, TX; Reno, NV",
+      "source": "Greenhouse: Fervo Energy",
+      "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4537474009",
+      "apply_url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4537474009",
+      "source_url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4537474009",
+      "date_posted": "2026-12-08",
+      "closing_date": null,
+      "salary_min": null,
+      "salary_max": null,
+      "description": "Powerblock Engineering Houston, Reno About Fervo Energy Fervo Energy (NASDAQ: FRVO) is a modern power company developing next-generation geothermal resources to meet the growing demand for affordable, reliable, 24/7 carbon-free energy. Our mission is to transform geothermal into America’s most dependable and affordable source of clean, around-the-clock power. By combining innovations in horizontal drilling, fiber-optic sensing, and advanced reservoir engineering, Fervo has developed a repeatable approach to building utility-scale enhanced geothermal systems. Our flagship Cape Station development in Utah is planned to deliver 500 MW of firm, carbon-free power, and we are advancing a development pipeline of more than 50 GW. Join us and work alongside world-class engineers, geoscientists, operators, project builders, and business leaders working to make geothermal a cornerstone of a more reliable, affordable, and sustainable energy future. Position Description Fervo is working to build the most cost-effective, repeatable geothermal power plants in the world. Joining Fervo’s Surface Engineering team means solving technical challenges with real-world impact, accelerating the clean energy transition, and improving how infrastructure is built. We are seeking process engineers who share Fervo’s mission and want to turn innovative ideas into practical designs. You will take responsibility for the quality, cost, and constructability of your work and help expand geothermal energy deployment. The Process Engineer will develop process designs and models to optimize Fervo’s geothermal surface facilities. Working with guidance from senior engineers, this role spans facility design, performance evaluation, and operational support. Responsibilities Develop process simulations, define operating requirements, and use operating data to evaluate facility performance. Generate and maintain P&IDs and line lists; prepare design bases, control philosophies, cause-and-effect documentation, hydraulic calculations, and specifications for equipment, piping, valves, and instruments. Work with engineering disciplines and suppliers to improve facility designs and meet project performance, cost, and schedule objectives. Support troubleshooting, root cause investigations, commissioning, performance testing, and startup to improve safety, operability, and maintainability. Participate in risk assessments, PHA, incident investigations, learning teams, and design reviews for compliance with applicable codes and standards. Qualifications Required Bachelor’s degree in chemical or mechanical engineering 5+ years of process engineering experience. Experience in process design and simulation, with familiarity with plant operations, piping systems, and hydraulic analysis. Strong proficiency in Aspen Plus or Aspen HYSYS; proficiency in AFT Arrow (or other hydraulic modeling software). Experience generating P&IDs and line lists and interpreting PFDs and heat and material balances; working knowledge of applicable codes and standards. Effective communication and presentation skills and the ability to collaborate across disciplines and support the evaluation of new technologies. Willing and able to travel to various field locations and Fervo office locations up to 25% of the time Preferred Experience with WinSim DESIGN II, other process modeling tools, and CFD software. Geothermal, O&G, or power generation experience; familiarity with electrical systems, one-line diagrams, and well diagrams is a plus. Experience with process facilities or pipeline systems; hands-on operations or maintenance experience and familiarity with process improvement methods (e.g., Lean Six Sigma, Agile). Location Fervo Energy is headquartered in Houston, TX with growing offices in Oakland, CA, Golden, CO, Reno, NV, and Salt Lake City, UT. This position will be eligible for some hybrid work flexibility, but regular in-office presence at the Houston or Reno offices will be required. Travel is required for this position. Benefits & Perks Fervo offers a comprehensive benefits package designed to support your health, financial well-being, and life outside of work. Benefits for eligible employees include: Medical, dental, and vision plan options Employer-paid basic life insurance and short-term and long-term disability coverage A 401(k) plan with up to 6% match Flexible paid time off and paid parental leave Family-building, fertility, hormonal health, pregnancy, postpartum, and parenting support through Carrot A dependent care FSA for eligible child and elder care expenses An annual Lifestyle Spending Account for eligible wellness expenses, including fitness, financial planning, pet insurance, and pet care Employee ownership opportunities through Fervo’s Employee Stock Purchase Program, as well as LTI and bonus opportunities for eligible roles Benefits and programs are subject to eligibility requirements and may change. Our Workplace Fervo Energy highly values having employees work in the office to foster collaboration and strengthen our company culture. This role follows a hybrid schedule, with team members expected to work in the office three days per week. Fervo considers this in-office schedule an essential function of the role. Your recruiter can share more information about the schedule. Equal Opportunity Employer Fervo Energy is an Equal Opportunity Employer and does not discriminate on the basis of race, color, creed, gender, religion, marital status, registered domestic partner status, age, national origin, ancestry, physical or mental disability, medical condition, sex, genetic information, sexual orientation, military or veteran status, or any other consideration made unlawful by federal, state, or local law. Fervo also prohibits discrimination based on the perception that an individual has any of these characteristics or is associated with a person who has or is perceived as having any of these characteristics.",
+      "query": "Fervo Energy EGS, geothermal reservoir engineering, subsurface analytics",
+      "direct_url": true,
+      "link_type": "direct",
+      "fit_score": 97,
+      "role_family": "geothermal",
+      "match_reasons": [
+        "geothermal",
+        "enhanced geothermal",
+        "EGS",
+        "reservoir",
+        "reservoir engineering"
       ]
     },
     {
@@ -748,14 +775,14 @@
       ]
     },
     {
-      "id": "1424f23f56a5a704",
+      "id": "30ce955ec612dbf9",
       "title": "Geothermal Engineer",
       "company": "Jobot",
       "location": "Sandia Base, Bernalillo County",
       "source": "Adzuna",
-      "url": "https://www.adzuna.com/land/ad/5976987242?se=0NTIXrHy8RGIp-gOppKEZg&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
-      "apply_url": "https://www.adzuna.com/land/ad/5976987242?se=0NTIXrHy8RGIp-gOppKEZg&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
-      "source_url": "https://www.adzuna.com/land/ad/5976987242?se=0NTIXrHy8RGIp-gOppKEZg&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
+      "url": "https://www.adzuna.com/land/ad/5976987242?se=8jaoimLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
+      "apply_url": "https://www.adzuna.com/land/ad/5976987242?se=8jaoimLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
+      "source_url": "https://www.adzuna.com/land/ad/5976987242?se=8jaoimLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
       "date_posted": "2026-11-24",
       "closing_date": null,
       "salary_min": 105000,
@@ -787,7 +814,7 @@
       "closing_date": null,
       "salary_min": null,
       "salary_max": null,
-      "description": "G&A Full Time Commercial Associate Role Overview Title: Commercial Associate Hours: Full-time; Salaried Location: Salt Lake City, UT Benefits Eligible: Yes Manager: Director of Commercial Strategy Mission – Why we exist and why we need you Geothermal energy is the most abundant renewable energy source in the world. There is 2,300 times more energy in geothermal heat in the ground than in oil, gas, coal, and methane combined. However, historically it’s been hard to find and expensive to develop. At Zanskar, we’re using better technology to find and develop new geothermal resources in order to make geothermal a cheap and vital contributor to a carbon-free electrical grid. This role helps Zanskar decide where to build, how to price, and which commercial structures make sense, so that geothermal projects reach customers faster and on stronger economics. The Commercial Associate turns open-ended market questions into clear recommendations that shape our development and deal strategy. They also support building customer relations and negotiations to close deals. Outcomes – Problems you’ll solve Within six months, you'll work with the Director of Commercial Strategy to evaluate new markets and increase the pipeline of contracted projects. This includes increasing market intelligence where you will have taken at least one open-ended problem, such as whether we should enter a particular market, and turned it into a work plan, a first-version model, expert input, and a CEO-ready memo with a clear recommendation and its key uncertainties. It will also include successful application and shortlisting in key RFPs for customers in those markets. Compare candidate power markets and recommend where Zanskar should focus, with a clear rationale and the key uncertainties behind the call Analyze pricing, underlying costs, and customer economics to help shape deals quickly and pressure-test commercial terms. May need to assess power price, congestion, basis, and curtailment risk for prospective projects and translate them into project economics and a recommended price to underwrite. Research behind-the-meter geothermal development, including the regulatory questions, customer needs, and how to tell the story, and work with counsel to reach legal conclusions Support customer negotiations and deals Consult market experts and synthesize their input into practical views on market rules, products, and risks Write concise memos for senior leadership Competencies – What we’re looking for Applied power market knowledge: You understand how power markets work and can explain how congestion, basis, curtailment, and ancillary services affect what a project earns. You have worked with nodal markets or are clearly able to get up to speed quickly, and you are willing to go deep on the details of a market you haven't seen before. Structured problem solver: Give you a loose question like 'should we enter this market?' and you can frame it, decide what to look at first, make reasonable assumptions, and build a first version without a template. You enjoy this kind of work and don't need it to be tightly defined. Analytical thinker: You are comfortable working with a financial model and connecting price, cost, and deal-term assumptions to project returns and explain what drives the result. You ground research in numbers where possible. Broad commercial judgment and willingness to speak up: You connect market details back to the business decision and land on a recommendation, not just an analysis. You take on work outside a narrow job description, and you challenge assumptions respectfully, including the manager's, when the evidence points elsewhere. Clear written communication: You can write a crisp memo for senior leaders that states the recommendation, the reasoning, and the main uncertainties. You are equally comfortable talking through the same material with a market expert or the finance team. Experience Experience analyzing power markets, energy commercial strategy, or a closely related field, with the depth of experience less important than demonstrated sharp, independent work Hands-on experience building or extending financial models in Excel or similar tools Track record of producing written recommendations or analyses that informed a business decision Preferred Familiarity with nodal markets, congestion and basis, or ancillary services Experience building or critiquing power price forecasts Exposure to PPAs, hedging, or capacity markets, especially in WECC. Location and Benefits The position is based out of our headquarters in Salt Lake City, Utah Paid holidays 18 days PTO + PTO accrual increase based on tenure Medical, Dental & Vision Coverage Short and Long Term Disability and Group Life Insurance Paid Parental Leave 401k Stock options Growth opportunities at a company with a direct impact in displacing carbon emissions Equal Opportunity Employer Zanskar is an equal-opportunity employer and complies with all applicable federal, state, and local fair employment practice laws.",
+      "description": "G&A Full Time Commercial Associate Role Overview Title: Commercial Associate Hours: Full-time; Salaried Location: Salt Lake City, UT Benefits Eligible: Yes Manager: Director of Commercial Strategy Mission – Why we exist and why we need you Geothermal energy is the most abundant renewable energy source in the world. There is 2,300 times more energy in geothermal heat in the ground than in oil, gas, coal, and methane combined. However, historically it’s been hard to find and expensive to develop. At Zanskar, we’re using better technology to find and develop new geothermal resources in order to make geothermal a cheap and vital contributor to a carbon-free electrical grid. This role helps Zanskar decide where to build, how to price, and which commercial structures make sense, so that geothermal projects reach customers faster and on stronger economics. The Commercial Associate turns open-ended market questions into clear recommendations that shape our development and deal strategy. They also support building customer relations and negotiations to close deals. Outcomes – Problems you’ll solve Within six months, you'll work with the Director of Commercial Strategy to evaluate new markets and increase the pipeline of contracted projects. This includes increasing market intelligence where you will have taken at least one open-ended problem, such as whether we should enter a particular market, and turned it into a work plan, a first-version model, an automated process, or a CEO-ready memo with a clear recommendation and its key uncertainties. It will also include successful application and shortlisting in key RFPs for customers in those markets. Compare candidate power markets and recommend where Zanskar should focus, with a clear rationale and the key uncertainties behind the call Analyze pricing, underlying costs, and customer economics to help shape deals quickly and pressure-test commercial terms. May need to assess power price, congestion, basis, and curtailment risk for prospective projects and translate them into project economics and a recommended price to underwrite. Research behind-the-meter geothermal development, including the regulatory questions, customer needs, and how to tell the story, and work with counsel to reach legal conclusions Support customer negotiations and deals Where possible, build AI-enabled tools and processes to simplify commercial analysis and processes Consult market experts and synthesize their input into practical views on market rules, products, and risks Write concise memos for senior leadership Competencies – What we’re looking for Applied power market knowledge: You understand how power markets work and can explain how congestion, basis, curtailment, and ancillary services affect what a project earns. You have worked with nodal markets or are clearly able to get up to speed quickly, and you are willing to go deep on the details of a market you haven't seen before. Structured problem solver: Give you a loose question like 'should we enter this market?' and you can frame it, decide what to look at first, make reasonable assumptions, and build a first version without a template. You enjoy this kind of work and don't need it to be tightly defined. Analytical thinker: You are comfortable working with a financial model and connecting price, cost, and deal-term assumptions to project returns and explain what drives the result. You ground research in numbers where possible. Broad commercial judgment and willingness to speak up: You connect market details back to the business decision and land on a recommendation, not just an analysis. You take on work outside a narrow job description, and you challenge assumptions respectfully, including the manager's, when the evidence points elsewhere. Clear written communication: You can write a crisp memo for senior leaders that states the recommendation, the reasoning, and the main uncertainties. You are equally comfortable talking through the same material with a market expert or the finance team. Experience Experience analyzing power markets, energy commercial strategy, or a closely related field, with the depth of experience less important than demonstrated sharp, independent work Hands-on experience building or extending financial models in Excel or similar tools Track record of producing written recommendations or analyses that informed a business decision Preferred Familiarity with nodal markets, congestion and basis, or ancillary services Experience building or critiquing power price forecasts Exposure to PPAs, hedging, or capacity markets, especially in WECC. Location and Benefits The position is based out of our headquarters in Salt Lake City, Utah Paid holidays 18 days PTO + PTO accrual increase based on tenure Medical, Dental & Vision Coverage Short and Long Term Disability and Group Life Insurance Paid Parental Leave 401k Stock options Growth opportunities at a company with a direct impact in displacing carbon emissions Equal Opportunity Employer Zanskar is an equal-opportunity employer and complies with all applicable federal, state, and local fair employment practice laws.",
       "query": "Zanskar geothermal exploration, data science, reservoir engineering, Utah",
       "direct_url": true,
       "link_type": "direct",
@@ -802,14 +829,14 @@
       ]
     },
     {
-      "id": "c77f41740ff3cec1",
+      "id": "e00d560d660f19e9",
       "title": "Geothermal Engineer",
       "company": "Jobot",
       "location": "Sandia Base, Bernalillo County",
       "source": "Adzuna",
-      "url": "https://www.adzuna.com/land/ad/5976987242?se=8F7BV7Hy8RGZi-GeLoewtQ&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
-      "apply_url": "https://www.adzuna.com/land/ad/5976987242?se=8F7BV7Hy8RGZi-GeLoewtQ&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
-      "source_url": "https://www.adzuna.com/land/ad/5976987242?se=8F7BV7Hy8RGZi-GeLoewtQ&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
+      "url": "https://www.adzuna.com/land/ad/5976987242?se=srnHgmLz8RGDc8eY4TavbQ&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
+      "apply_url": "https://www.adzuna.com/land/ad/5976987242?se=srnHgmLz8RGDc8eY4TavbQ&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
+      "source_url": "https://www.adzuna.com/land/ad/5976987242?se=srnHgmLz8RGDc8eY4TavbQ&utm_medium=api&utm_source=73a899c4&v=014E268B9C7BF22CFE3137BB7AB3054A4790B41D",
       "date_posted": "2026-11-24",
       "closing_date": null,
       "salary_min": 105000,
@@ -937,14 +964,14 @@
       ]
     },
     {
-      "id": "db35407c68c746e0",
+      "id": "51030eec8af08a64",
       "title": "Postdoctoral Research Associate in Chemical Design and Formulation of Densified Fluids for Superhot Geothermal Systems",
       "company": "Los Alamos National Laboratory",
       "location": "White Rock, Los Alamos County",
       "source": "Adzuna",
-      "url": "https://www.adzuna.com/land/ad/5924125630?se=krXYVrHy8RGNsqexECb0yA&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
-      "apply_url": "https://www.adzuna.com/land/ad/5924125630?se=krXYVrHy8RGNsqexECb0yA&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
-      "source_url": "https://www.adzuna.com/land/ad/5924125630?se=krXYVrHy8RGNsqexECb0yA&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
+      "url": "https://www.adzuna.com/land/ad/5924125630?se=YqPogWLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
+      "apply_url": "https://www.adzuna.com/land/ad/5924125630?se=YqPogWLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
+      "source_url": "https://www.adzuna.com/land/ad/5924125630?se=YqPogWLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
       "date_posted": "2026-10-12",
       "closing_date": null,
       "salary_min": 119366.72,
@@ -964,14 +991,14 @@
       ]
     },
     {
-      "id": "c3f2e6f1618fa013",
+      "id": "c54baa7392cd2fa5",
       "title": "Postdoctoral Research Associate in Chemical Design and Formulation of Densified Fluids for Superhot Geothermal Systems",
       "company": "Los Alamos National Laboratory",
       "location": "White Rock, Los Alamos County",
       "source": "Adzuna",
-      "url": "https://www.adzuna.com/land/ad/5924125630?se=0NTIXrHy8RGIp-gOppKEZg&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
-      "apply_url": "https://www.adzuna.com/land/ad/5924125630?se=0NTIXrHy8RGIp-gOppKEZg&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
-      "source_url": "https://www.adzuna.com/land/ad/5924125630?se=0NTIXrHy8RGIp-gOppKEZg&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
+      "url": "https://www.adzuna.com/land/ad/5924125630?se=8jaoimLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
+      "apply_url": "https://www.adzuna.com/land/ad/5924125630?se=8jaoimLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
+      "source_url": "https://www.adzuna.com/land/ad/5924125630?se=8jaoimLz8RGQ_dNvClMZTQ&utm_medium=api&utm_source=73a899c4&v=86EB25590019427F989996FAECADDBC85DA1EBC3",
       "date_posted": "2026-10-12",
       "closing_date": null,
       "salary_min": 119366.72,
